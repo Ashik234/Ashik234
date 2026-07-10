@@ -5,23 +5,16 @@
 
 ## Connect
 
-LinkedIn: [ashiik](https://www.linkedin.com/in/ashiik/)
+LinkedIn: [ashiik](https://www.linkedin.com/in/ashiik/) <br>
+Portfolio: [Ashik](https://ashik-k.vercel.app/)
 
 ## Tech Stack
 
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,postgresql,nextjs,redux,git" />
+<img src="https://skillicons.dev/icons?i=js,react,ts,nodejs,mongodb,postgresql,nextjs,redux,git" />
 
 ## GitHub Stats
 
 <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=ashik234&show_icons=true&theme=dark"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=ashik234&show_icons=true"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
     <img src="https://github-readme-stats.vercel.app/api?username=ashik234&show_icons=true" />
   </picture>
 
