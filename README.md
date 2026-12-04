@@ -6,7 +6,8 @@
 ## Connect
 
 LinkedIn: [ashiik](https://www.linkedin.com/in/ashiik/) <br>
-Portfolio: [Ashik](https://ashik-k.vercel.app/)
+Portfolio: [Ashik](https://ashik-k.vercel.app/) <br>
+Email: [ashikk.dev@gmail.com](mailto:ashikk.dev@gmail.com)
 
 ## Tech Stack
 
